@@ -18,7 +18,8 @@
 venv/
 /htmlcov/
 \#*#
-.vscode/settings.json
 setup.sh
 .python-version
 .*.swp
+config.bat
+node_modules
